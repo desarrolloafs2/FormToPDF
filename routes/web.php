@@ -62,3 +62,6 @@ Route::post('{type}', [PdfController::class, 'generate'])
             'isForTesting' => true, // Relleno automático para pruebas
         ]);
     });
+
+
+    
